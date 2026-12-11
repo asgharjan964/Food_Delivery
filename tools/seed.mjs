@@ -1,0 +1,12 @@
+import { initializeApp, applicationDefault } from 'firebase-admin/app';
+import { getFirestore } from 'firebase-admin/firestore';
+import { readFile } from 'node:fs/promises';
+const projectId = process.argv[2];
+if (!projectId) throw new Error('Usage: node seed.mjs YOUR_PROJECT_ID');
+initializeApp({credential: applicationDefault(), projectId});
+const db = getFirestore();
+const restaurants = JSON.parse(await readFile(new URL('./restaurants.json', import.meta.url), 'utf8'));
+const batch = db.batch();
+for (const {id,...data} of restaurants) batch.set(db.collection('restaurants').doc(id),data);
+await batch.commit();
+console.log(`Seeded ${restaurants.length} restaurants in ${projectId}`);

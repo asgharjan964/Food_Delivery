@@ -1,0 +1,126 @@
+[
+  {
+    "id": "burger",
+    "name": "Burger District",
+    "cuisine": "Burgers",
+    "emoji": "🍔",
+    "eta": "25–35 min",
+    "rating": 4.8,
+    "menu": [
+      {
+        "id": "classic",
+        "name": "Classic Beef Burger",
+        "description": "Juicy grilled beef, lettuce, cheese and house sauce.",
+        "emoji": "🍔",
+        "price": 650
+      },
+      {
+        "id": "zinger",
+        "name": "Crispy Zinger",
+        "description": "Crispy chicken fillet with creamy mayo and lettuce.",
+        "emoji": "🍔",
+        "price": 590
+      },
+      {
+        "id": "fries",
+        "name": "Loaded Fries",
+        "description": "Golden fries with cheese and spicy sauce.",
+        "emoji": "🍟",
+        "price": 350
+      }
+    ]
+  },
+  {
+    "id": "pizza",
+    "name": "The Pizza Oven",
+    "cuisine": "Pizza",
+    "emoji": "🍕",
+    "eta": "30–40 min",
+    "rating": 4.7,
+    "menu": [
+      {
+        "id": "fajita",
+        "name": "Chicken Fajita Pizza",
+        "description": "Medium pizza with chicken, peppers and mozzarella.",
+        "emoji": "🍕",
+        "price": 1200
+      },
+      {
+        "id": "tikka",
+        "name": "Chicken Tikka Pizza",
+        "description": "Medium pizza with spicy tikka and melted cheese.",
+        "emoji": "🍕",
+        "price": 1250
+      },
+      {
+        "id": "bread",
+        "name": "Garlic Bread",
+        "description": "Toasted bread with garlic butter.",
+        "emoji": "🥖",
+        "price": 320
+      }
+    ]
+  },
+  {
+    "id": "desi",
+    "name": "Desi Kitchen",
+    "cuisine": "Desi",
+    "emoji": "🍛",
+    "eta": "20–35 min",
+    "rating": 4.9,
+    "menu": [
+      {
+        "id": "biryani",
+        "name": "Chicken Biryani",
+        "description": "Aromatic basmati rice and tender spiced chicken.",
+        "emoji": "🍛",
+        "price": 380
+      },
+      {
+        "id": "karahi",
+        "name": "Chicken Karahi",
+        "description": "Half portion cooked with tomatoes and spices.",
+        "emoji": "🍲",
+        "price": 1100
+      },
+      {
+        "id": "naan",
+        "name": "Butter Naan",
+        "description": "Fresh tandoor-baked bread.",
+        "emoji": "🫓",
+        "price": 90
+      }
+    ]
+  },
+  {
+    "id": "sweet",
+    "name": "Sweet Spot",
+    "cuisine": "Desserts",
+    "emoji": "🍩",
+    "eta": "15–25 min",
+    "rating": 4.6,
+    "menu": [
+      {
+        "id": "brownie",
+        "name": "Chocolate Brownie",
+        "description": "Rich chocolate brownie with a soft centre.",
+        "emoji": "🍫",
+        "price": 320
+      },
+      {
+        "id": "shake",
+        "name": "Oreo Shake",
+        "description": "Chilled milkshake with crushed cookies.",
+        "emoji": "🥤",
+        "price": 450
+      },
+      {
+        "id": "donut",
+        "name": "Glazed Donut",
+        "description": "Fresh fluffy donut with sugar glaze.",
+        "emoji": "🍩",
+        "price": 220
+      }
+    ]
+  }
+]
